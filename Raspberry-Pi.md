@@ -1,5 +1,5 @@
 ### Setup connection to Rpi
-There are two ways that you can access the Rpi OS
+There are two ways you can access the Rpi OS
 
 **Physical Connection**
 1. Connect HDMI, keyboard and mouse to Rpi and use it like a computer
