@@ -12,5 +12,5 @@ There are two ways that you can access the Rpi OS
 5. **For Bash/Linux/MacOS**: `ssh pi@<IP ADDRESS>`, on prompt password: `raspberry`
  
 ### Setup RpiClient.py
-1. Run `sudo python Desktop/cg3002/comms/RpiClient.py [IP ADDRESS] [PORT]`
+1. On bootup into Rpi, run `sudo python Desktop/cg3002/comms/RpiClient.py [IP ADDRESS] [PORT]`, no configurations needed
 2. To find the IP ADDRESS And PORT, refer to [Server Wiki](https://github.com/weikangong/CG3002/wiki/Server)
