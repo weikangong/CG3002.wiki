@@ -16,6 +16,5 @@ This space will help you get up and running the full system.
 3. Take note of the pids
 4. Exit out of `htop`
 5. Kill the processes in this manner: `sudo kill -9 <pid>`
-***
 
 Add on any limitations/issues you have found!
