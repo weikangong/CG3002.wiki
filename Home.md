@@ -10,8 +10,8 @@ This space will help you get up and running the full system.
 
 ### Caveats
 * When restarting whole system, both `RpiCLient.py` and `ArduinoClient` must restart to initiate handshake again
-   1. How to restart Arduino: Close serial monitor and open again OR press reset button on Arduino
-   2. How to restart Rpi: Ctrl+C to terminate program
+>    1. How to restart Arduino: Close serial monitor and open again OR press reset button on Arduino
+>    2. How to restart Rpi: Ctrl+C to terminate program
 * When terminating RpiClient.py, it might not fully terminate and cause subsequent runs of RpiClient.py to fail handshake, to resolve this:
     1. In Rpi terminal, run `htop`
     2. Find the processes that are still running, look for commands like `sudo python RpiClient.py...`
