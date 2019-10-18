@@ -4,7 +4,7 @@
 > If http-server command not found, you need to install it:
 > 1. Ensure you have npm, else google how to install
 > 2. npm -g install http-server
-3. Take note of the IP ADDRESS and PORT number
+3. Take note of the IP ADDRESS and PORT
 
 ### Setup evaluation server
 1. Open windows terminal
