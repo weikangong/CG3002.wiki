@@ -6,7 +6,7 @@ This space will help you get up and running the full system.
 
 ### Setups
 * [Arduino](https://github.com/weikangong/CG3002/wiki/Arduino)
-* [Raspberry Pi](https://github.com/weikangong/CG3002/wiki/RaspberryPi)
+* [Raspberry Pi](https://github.com/weikangong/CG3002/wiki/Raspberry-Pi)
 
 ### Caveats
 * When restarting whole system, both `RpiCLient.py` and `ArduinoClient` must restart to initiate handshake again
