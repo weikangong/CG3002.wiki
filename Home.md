@@ -1,4 +1,4 @@
-This space will help you get up and running the full system.
+This space will help you get up to speed running the system.
 
 ### Important files
 * [ArduinoClient](https://github.com/weikangong/CG3002/tree/master/comms/ArduinoClient)
