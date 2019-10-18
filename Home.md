@@ -1,6 +1,6 @@
 This space will help you get up to speed running the system.
 
-### Important files
+### Important Files
 * [ArduinoClient](https://github.com/weikangong/CG3002/tree/master/comms/ArduinoClient)
 * [RpiClient](https://github.com/weikangong/CG3002/tree/master/comms)
 * [5 Moves Evaluation Server](https://github.com/weikangong/CG3002/tree/master/comms)
