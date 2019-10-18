@@ -5,7 +5,7 @@ This space will help you get up to speed running the system.
 * [RpiClient](https://github.com/weikangong/CG3002/tree/master/comms)
 * [5 Moves Evaluation Server](https://github.com/weikangong/CG3002/tree/master/comms)
 
-### Setups
+### Sections
 * [Arduino](https://github.com/weikangong/CG3002/wiki/Arduino)
 * [Raspberry Pi](https://github.com/weikangong/CG3002/wiki/Raspberry-Pi)
 * [Server](https://github.com/weikangong/CG3002/wiki/Server)
