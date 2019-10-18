@@ -7,6 +7,7 @@ This space will help you get up and running the full system.
 ### Setups
 * [Arduino](https://github.com/weikangong/CG3002/wiki/Arduino)
 * [Raspberry Pi](https://github.com/weikangong/CG3002/wiki/Raspberry-Pi)
+* [Server](https://github.com/weikangong/CG3002/wiki/Server)
 
 ### Caveats
 **Refer here for troubleshooting. Add on any limitations/issues you have found!**
