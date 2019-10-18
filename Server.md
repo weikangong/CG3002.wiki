@@ -7,6 +7,7 @@
 3. Take note of the IP ADDRESS and PORT
 
 ### Setup evaluation server
+[Evaluation Server](https://github.com/weikangong/CG3002/blob/master/images/evaluation-server.jpg)
 1. Open windows terminal
 2. cd into comms folder
 3. Run `python final_eval_server_5moves.py <IP ADDRESS> <PORT>`
