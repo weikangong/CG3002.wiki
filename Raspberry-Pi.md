@@ -13,5 +13,5 @@ There are two ways that you can access the Rpi OS
  
 ### Setup RpiClient.py
 1. On bootup into Rpi, run `sudo python Desktop/cg3002/comms/RpiClient.py [IP ADDRESS] [PORT]`, no configurations needed
-2. To find the IP ADDRESS And PORT, refer to [Server Wiki](https://github.com/weikangong/CG3002/wiki/Server)
+2. To find the IP ADDRESS And PORT, refer to [Server Section](https://github.com/weikangong/CG3002/wiki/Server)
 3. On prompt secret key: `panickerpanicker`
