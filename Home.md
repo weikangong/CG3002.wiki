@@ -14,7 +14,7 @@ This space will help you get up and running the full system.
     1. In Rpi terminal, run `htop`
     2. Find the processes that are still running, look for commands like `sudo python RpiClient.py...`
     3. Take note of the pids
-4. Exit out of `htop`
-5. Kill the processes: `sudo kill -9 <pid>`
+    4. Exit out of `htop`
+    5. Kill the processes: `sudo kill -9 <pid>`
 
 Add on any limitations/issues you have found!
