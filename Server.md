@@ -1,0 +1,13 @@
+### Setup http-server
+1. Open windows terminal
+2. Run `http-server`
+> If http-server command not found, you need to install it:
+> 1. Ensure you have npm, else google how to install
+> 2. npm -g install http-server
+3. Take note of the IP ADDRESS and PORT number
+
+### Setup evaluation server
+1. Open windows terminal
+2. cd into comms folder
+3. Run `final_eval_server_5moves.py` <IP ADDRESS> <PORT>
+4. A new window showing the move should pop up
