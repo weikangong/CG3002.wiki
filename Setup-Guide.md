@@ -1,12 +1,10 @@
-Welcome to the CG3002 wiki!
-
-This space will help to get you up and running the full system.
+This space will help you get up and running the full system.
 
 ### Important files
 * [ArduinoClient](https://github.com/weikangong/CG3002/tree/master/comms/ArduinoClient)
 * [RpiClient](https://github.com/weikangong/CG3002/tree/master/comms)
 
-# Setups
+### Setups
 * [Arduino](https://github.com/weikangong/CG3002/wiki/Arduino)
 * [Raspberry Pi](https://github.com/weikangong/CG3002/wiki/RaspberryPi)
 
@@ -18,4 +16,6 @@ This space will help to get you up and running the full system.
 3. Take note of the pids
 4. Exit out of `htop`
 5. Kill the processes in this manner: `sudo kill -9 <pid>`
+***
+
 Add on any limitations/issues you have found!
