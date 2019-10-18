@@ -1,4 +1,5 @@
 ### Setup http-server
+![](https://github.com/weikangong/CG3002/blob/master/images/http-server.jpg)
 1. Open windows terminal
 2. Run `http-server`
 > If http-server command not found, you need to install it:
