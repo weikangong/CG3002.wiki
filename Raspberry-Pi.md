@@ -9,8 +9,9 @@ There are two ways that you can access the Rpi OS
 2. On bootup, connect to your mobile hotspot, Rpi will autoconnect to authenticated wifi on subsequent bootup
 3. Download [PUTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) for windows. If you are using Bash/Linux/MacOS, no need this step since ssh is built into terminal
 4. **For windows**: Open PUTTY, key in IP address of Rpi, this can be found on your phone/computer
-5. Enter the crendential on prompt: `Username: pi, Password: raspberry`
-5. **For Bash/Linux/MacOS**: `ssh pi@<IP ADDRESS>`, on prompt password: `raspberry`
+> Enter the crendential on prompt: `Username: pi, Password: raspberry`
+5. **For Bash/Linux/MacOS**: `ssh pi@<IP ADDRESS>`,
+> Password: `raspberry`
  
 ### Setup RpiClient.py
 1. Run `sudo python Desktop/cg3002/comms/RpiClient.py [IP ADDRESS] [PORT]`
