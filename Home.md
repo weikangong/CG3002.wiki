@@ -9,7 +9,7 @@ This space will help you get up and running the full system.
 * [Raspberry Pi](https://github.com/weikangong/CG3002/wiki/Raspberry-Pi)
 
 ### Caveats
-**Refer here for troubleshootig. Add on any limitations/issues you have found!**
+**Refer here for troubleshooting. Add on any limitations/issues you have found!**
 * When restarting whole system, both `RpiCLient.py` and `ArduinoClient` must restart to initiate handshake again
 >    1. How to restart Arduino: Close serial monitor and open again OR press reset button on Arduino
 >    2. How to restart Rpi: Ctrl+C to terminate program
