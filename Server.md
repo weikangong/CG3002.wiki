@@ -4,3 +4,4 @@
 2. cd into final folder
 3. Run `python final_eval_server_5moves.py <IP ADDRESS> <PORT>`
 4. A new window showing the move should pop up
+5. On prompt secret key: `panickerpanicker`
