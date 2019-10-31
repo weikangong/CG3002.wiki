@@ -13,6 +13,6 @@ There are two ways you can access the Rpi OS
 6. **For Bash/Linux/MacOS**: `ssh pi@<IP ADDRESS>`, on prompt password: `raspberry`
  
 ### Setup RpiClient.py
-1. On bootup into Rpi, run `sudo python Desktop/cg3002/comms/RpiClient.py [IP ADDRESS] [PORT]`, no configurations needed
+1. On bootup into Rpi, run `python Desktop/cg3002/final/RpiClient.py [IP ADDRESS] [PORT] [csv <True, False>]`, no configurations needed
 2. To find the IP ADDRESS and PORT, refer to [Server Section](https://github.com/weikangong/CG3002/wiki/Server)
 3. On prompt secret key: `panickerpanicker`
