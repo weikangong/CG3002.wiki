@@ -13,8 +13,8 @@ This space will help you get up to speed running the system.
 ### Caveats
 **Refer here for troubleshooting. Add on any limitations/issues you have found!**
 * When restarting whole system, both `RpiCLient.py` and `ArduinoClient.ino` must restart to initiate handshake again
->    ~~1. How to restart ArduinoClient.ino: Close serial monitor and open again OR press reset button on Arduino~~
->    ~~2. How to restart RpiClient.py: Ctrl+C to terminate program, if does not terminate, close terminal, refer to next troubleshoot~~
+>    1. ~~How to restart ArduinoClient.ino: Close serial monitor and open again OR press reset button on Arduino~~
+>    2. ~~How to restart RpiClient.py: Ctrl+C to terminate program, if does not terminate, close terminal, refer to next troubleshoot~~
 > * RpiClient.py will on `KeyboardInterrupt` initiate a reset of Arduino automatically, no need for manual reset.
 
 * When terminating RpiClient.py, it might not fully terminate and cause subsequent runs of RpiClient.py to fail handshake, to resolve this:
